@@ -6613,7 +6613,7 @@ html {
   background-repeat: no-repeat;
   background-position: bottom center;
 }
-.career-bg, .application-form-bg {
+.career-bg {
   background: url("../images/new-Q.svg") left bottom 0% no-repeat, radial-gradient(50.91% 80.18% at 0.28% 50.39%, var(--Dark-Colors-Dark-4, #4A4C4A) 0%, var(--Dark-Colors-Dark-1, #0B0C0B) 72.67%), var(--Dark-Colors-Dark-1, #0B0C0B);
 }
 @property --tw-border-spacing-x {
