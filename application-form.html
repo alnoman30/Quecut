@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact</title>
+    <title>Application</title>
     <!-- Splide CSS -->
     <link
       rel="stylesheet"
@@ -396,125 +396,359 @@
     <!-- navbar end -->
 
     <!-- ============ banner ============ -->
-    <section class="career-bg py-12 sm:py-16 md:py-18 lg:py-21">
+    <section class="application-form-bg py-12 sm:py-16 md:py-18 lg:py-21">
       <div class="container">
-        <!-- ===== TOP HEADER SECTION ===== -->
-        <div
-          class="grid lg:grid-cols-2 gap-3 md:gap-8 mb-6 md:mb-12 text-center lg:text-left"
-        >
-          <!-- Left Heading -->
-          <h1
-            class="text-[36px] capitalize sm:text-[42px] xl:text-[56px] font-fira font-light leading-[110%] bg-[linear-gradient(85deg,#D2F234_1.96%,#BEBEBE_10.84%,#FFF_44.28%)] bg-clip-text text-transparent"
+        <div class="max-w-3xl mx-auto">
+          <!-- ===== APPLICATION FORM CONTAINER ===== -->
+          <div
+            class="rounded-3xl border border-[#4A4C4A] bg-[linear-gradient(180deg,_#4A4C4A_0%,_#0B0C0B_6.25%,_#0B0C0B_94.41%,_#696B69_99.04%)] sm:p-6 p-4 lg:p-9 text-center"
           >
-            Build a Career You'll Love Forever
-          </h1>
+            <!-- Top heading -->
+            <h1
+              class="text-[36px] capitalize sm:text-[42px] xl:text-[56px] font-fira font-light leading-[110%] bg-[linear-gradient(85deg,#D2F234_1.96%,#BEBEBE_10.84%,#FFF_44.28%)] bg-clip-text text-transparent mb-2"
+            >
+              Application Form
+            </h1>
 
-          <!-- Right Description -->
-          <p
-            class="text-dark7 text-sm sm:text-base md:text-xl xl:text-[22px] font-light leading-[150%]"
-          >
-            Highly talented and skilled GRAPHICS DESIGN professionals are always
-            welcome at PexNet. If you’re confident you’ve what it takes, we’d
-            love to hear from you.
-          </p>
-        </div>
+            <!-- Right Description -->
+            <p
+              class="text-dark7 text-sm sm:text-base md:text-xl xl:text-[22px] font-light leading-[150%] mb-6"
+            >
+              Join our team and help us build the future together.
+            </p>
 
-        <!-- ===== MAIN CARD CONTAINER ===== -->
-        <div
-          class="relative rounded-3xl bg-[#0B0C0B] overflow-hidden pt-12 px-2 sm:px-6 pb-6"
-          style="
-            background-image: url(assets/images/career-banner-card-bg.webp);
-            background-size: cover;
-            background-position: center;
-          "
-        >
-          <!-- Optional: Visual Collage / Group Images Section -->
-          <div class="relative flex items-center justify-center mb-6 sm:mb-5">
-            <div
-              class="flex flex-wrap items-center justify-center gap-4 lg:gap-6 z-10"
-            >
-              <img
-                src="assets/images/career-group-image.webp"
-                alt="Team Workspace"
-                class="object-contain"
-              />
-            </div>
-          </div>
+            <!-- Form Elements -->
+            <form class="flex flex-col gap-1.5 sm:gap-3 text-left">
+              <!-- Row 1: First Name & Email Address -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-3">
+                <input
+                  type="text"
+                  placeholder="First name*"
+                  required
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+                <input
+                  type="email"
+                  placeholder="Email address*"
+                  required
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+              </div>
 
-          <!-- ===== STATISTICS GRID ===== -->
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-            <!-- Stat Item 1 -->
-            <div
-              class="rounded-md sm:rounded-2xl md:rounded-3xl bg-[linear-gradient(180deg,#0B0C0B_67.04%,#4A4C4A_100%)] p-2 sm:p-4 md:p-6"
-            >
-              <h3
-                class="text-white font-fira text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] font-light leading-[110%] capitalize mb-1 sm:mb-2 md:mb-4"
+              <!-- Row 2: Current Company & Portfolio Link -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-3">
+                <input
+                  type="text"
+                  placeholder="Current Company"
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+                <input
+                  type="url"
+                  placeholder="Portfolio Link *"
+                  required
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+              </div>
+
+              <!-- Row 3: Current Position & Years of Experience -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-3">
+                <input
+                  type="text"
+                  placeholder="Current Position"
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+                <input
+                  type="text"
+                  placeholder="Years of Experience *"
+                  required
+                  class="w-full rounded-full bg-[#1C1D1C] px-6 py-3 sm:text-base text-sm font-normal leading-[150%] text-white placeholder:text-[#9EA19E] outline-none focus:ring-1 focus:ring-yellow1"
+                />
+              </div>
+
+              <!-- Upload CV / Resume Box -->
+              <div
+                class="relative flex flex-col items-center justify-center rounded-3xl border border-dashed border-[#9EA19E] bg-dark2 px-6 py-4.5 text-center cursor-pointer hover:border-yellow1 transition-colors duration-200"
               >
-                <span class="career-counter" data-target="25" data-suffix="+"
-                  >0</span
+                <input
+                  type="file"
+                  class="absolute inset-0 opacity-0 cursor-pointer w-full h-full"
+                  required
+                />
+                <img
+                  src="assets/images/application-upload-cloud.svg"
+                  class="img-fluid w-12 h-12 mb-3"
+                  alt="upload cloud icon"
+                />
+                <p
+                  class="text-yellow1 font-fira text-sm sm:text-base md:text-xl xl:text-xl font-bold leading-[120%] mb-1.5 sm:mb-2"
                 >
-              </h3>
-              <p
-                class="text-dark7 text-sm sm:text-base md:text-lg lg:text-xl font-medium leading-[150%]"
+                  Upload Your CV / Resume
+                </p>
+                <p class="text-dark6 text-sm font-normal leading-[150%]">
+                  <span class="text-yellow1 underline">Click here</span> to
+                  upload your file or drag and drop it here.
+                </p>
+              </div>
+
+              <!-- Submit Button -->
+              <button
+                type="submit"
+                class="mt-1.5 sm:mt-2 cursor-pointer flex sm:h-13 h-10.5 w-full items-center justify-center gap-2 rounded-full bg-yellow1 px-7 font-fira text-base font-bold uppercase text-[#0B0C0B] transition-opacity duration-300 hover:opacity-90"
               >
-                Open Positions
-              </p>
-            </div>
-            <!-- Stat Item 2 -->
-            <div
-              class="rounded-md sm:rounded-2xl md:rounded-3xl bg-[linear-gradient(180deg,#0B0C0B_67.04%,#4A4C4A_100%)] p-2 sm:p-4 md:p-6"
-            >
-              <h3
-                class="text-white font-fira text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] font-light leading-[110%] capitalize mb-1 sm:mb-2 md:mb-4"
-              >
-                <span class="career-counter" data-target="90" data-suffix="%"
-                  >0</span
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-              </h3>
-              <p
-                class="text-dark7 text-sm sm:text-base md:text-lg lg:text-xl font-medium leading-[150%]"
-              >
-                Employee Retention
-              </p>
-            </div>
-            <!-- Stat Item 3 -->
-            <div
-              class="rounded-md sm:rounded-2xl md:rounded-3xl bg-[linear-gradient(180deg,#0B0C0B_67.04%,#4A4C4A_100%)] p-2 sm:p-4 md:p-6"
-            >
-              <h3
-                class="text-white font-fira text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] font-light leading-[110%] capitalize mb-1 sm:mb-2 md:mb-4"
-              >
-                <span class="career-counter" data-target="350" data-suffix="+"
-                  >0</span
-                >
-              </h3>
-              <p
-                class="text-dark7 text-sm sm:text-base md:text-lg lg:text-xl font-medium leading-[150%]"
-              >
-                Projects Completed
-              </p>
-            </div>
-            <!-- Stat Item 4 -->
-            <div
-              class="rounded-md sm:rounded-2xl md:rounded-3xl bg-[linear-gradient(180deg,#0B0C0B_67.04%,#4A4C4A_100%)] p-2 sm:p-4 md:p-6"
-            >
-              <h3
-                class="text-white font-fira text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] font-light leading-[110%] capitalize mb-1 sm:mb-2 md:mb-4"
-              >
-                <span class="career-counter" data-target="75" data-suffix="+"
-                  >0</span
-                >
-              </h3>
-              <p
-                class="text-dark7 text-sm sm:text-base md:text-lg lg:text-xl font-medium leading-[150%]"
-              >
-                Dedicated Team Members
-              </p>
-            </div>
+                  <path
+                    d="M1 8h13m0 0-5-5m5 5-5 5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Submit Application
+              </button>
+            </form>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- achievements start -->
+    <section class="achievements-section py-6 bg-[#0B0C0B] overflow-hidden">
+      <div class="achievements-slider splide" aria-label="Achievements">
+        <div class="splide__track overflow-visible">
+          <ul class="splide__list flex items-stretch">
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/rose-neal.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Rose Neal
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/google-rating.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white uppercase font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Google
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/meta.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Meta
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/adobe.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Adobe
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/aversan.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Aversan
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/fiverr.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Fiverr
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/rose-neal.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Rose Neal
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/google-rating.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white uppercase font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Google
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/meta.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Meta
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/adobe.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Adobe
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/aversan.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Aversan
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="splide__slide w-auto shrink-0">
+              <div
+                class="flex items-center sm:gap-4 gap-3 md:gap-6 sm:px-6 sm:py-5 py-3 px-3 md:rounded-3xl rounded-xl bg-dark3 whitespace-nowrap h-full"
+              >
+                <img
+                  src="assets/images/fiverr.svg"
+                  class="img-fluid md:h-auto md:max-h-auto sm:max-h-[55px] max-h-[40px]"
+                  alt="achievement icon"
+                />
+                <div>
+                  <p
+                    class="m-0 text-white font-fira md:text-xl sm:text-lg text-base lg:text-2xl font-extrabold leading-[110%] font-fira"
+                  >
+                    Fiverr
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- achievements end -->
 
     <!-- Benefits & Compensations -->
     <section class="section-padding bg-dark1">
