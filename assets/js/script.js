@@ -679,8 +679,6 @@ document.addEventListener('DOMContentLoaded', () => {
 // faq section start
 
 
-
-
 function initFAQ(section) {
 const faqItems = section.querySelectorAll('.faq-item');
 if (!faqItems.length) return;
